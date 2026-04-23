@@ -656,5 +656,4 @@ const RegionMap = () => {
     </div>
   );
 };
-
 export default RegionMap;
